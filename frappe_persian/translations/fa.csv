@@ -1,0 +1,482 @@
+Flow,گردش کار
+Tools,ابزارها
+Company,شرکت
+CRM,مدیریت ارتباط با مشتری
+Support,پشتیبانی
+Day Book,دفتر روزنامه
+Stock Valuation Comparison,مقایسه ارزش‌گذاری موجودی
+IRS 1099,فرم مالیاتی 1099 آمریکا
+Accounts and Transaction Details,حساب‌ها و جزئیات تراکنش
+Complete Work Order Based On,مبنای تکمیل دستور تولید
+MPS,برنامه اصلی تولید
+Produce Item per Operation,تولید کالا در هر مرحله عملیات
+Components,اجزا
+Frequently Bought HTML,کالاهای پرتکرار در خرید
+Party Specific Items HTML,کالاهای اختصاصی طرف حساب
+Add {0},افزودن {0},Primary action in tree view
+Add Account,افزودن حساب
+More actions,اقدام‌های بیشتر
+Create a new document,ایجاد سند جدید
+1 uploaded file is waiting for review.,1 فایل بارگذاری‌شده در انتظار بررسی است.
+{0} uploaded files are waiting for review.,{0} فایل بارگذاری‌شده در انتظار بررسی است.
+Add many from a spreadsheet,افزودن گروهی از فایل صفحه‌گسترده
+Apply Assignment Rule,اعمال قاعده ارجاع
+Cancel {0} documents?,آیا {0} سند لغو شود؟
+Clear Assignment,حذف ارجاع
+Clear the filters to see all records.,برای دیدن همه سوابق، فیلترها را پاک کنید.
+Column width cannot be saved because Disable Scrolling is enabled in List Settings,چون پیمایش در تنظیمات فهرست غیرفعال شده است، ذخیره عرض ستون ممکن نیست.
+Create from PDFs or images,ایجاد از فایل پی‌دی‌اف یا تصویر
+Create your first {0} to get started.,برای شروع، اولین {0} را ایجاد کنید.
+Customize Quick Filters,تنظیم فیلترهای سریع
+Delete {0} item permanently?,آیا {0} مورد برای همیشه حذف شود؟
+Delete {0} items permanently?,آیا {0} مورد برای همیشه حذف شوند؟
+List virtualization failed to load. Rendering full list.,بارگذاری تدریجی فهرست انجام نشد. کل فهرست نمایش داده می‌شود.
+Navigate list down,حرکت به پایین فهرست
+Navigate list up,حرکت به بالای فهرست
+Open list item,باز کردن مورد انتخابی
+Refreshing,در حال به‌روزرسانی
+Restrictions,محدودیت‌ها
+Select list item,انتخاب یک مورد از فهرست
+Select multiple list items,انتخاب چند مورد از فهرست
+Settings - {0},تنظیمات {0}
+Submit {0} documents?,آیا {0} سند ثبت نهایی شود؟
+This DocType is deprecated and may be removed in a future release,این نوع سند قدیمی است و ممکن است در نسخه‌های بعدی حذف شود.
+Done: {0},انجام شد، {0}
+Good afternoon,بعدازظهر بخیر
+"Good afternoon, {0}",{0}، بعدازظهر بخیر
+Good evening,عصر بخیر
+"Good evening, {0}",{0}، عصر بخیر
+Good morning,صبح بخیر
+"Good morning, {0}",{0}، صبح بخیر
+Optional,اختیاری
+Play video,پخش ویدیو
+Submit it to finish this step.,برای تکمیل این مرحله، سند را ثبت نهایی کنید.
+You're all set.,همه چیز آماده است.
+YouTube video player,پخش‌کننده ویدیوی یوتیوب
+{0} of {1} done · {2} skipped,از {1} مرحله، {0} مرحله انجام شده و {2} مرحله رد شده است.
+{0} of {1} steps done,از {1} مرحله، {0} مرحله انجام شده است.
+Add to the Sidebar,افزودن به نوار کناری
+Add to the dock,افزودن به نوار برنامه‌ها
+All apps,همه برنامه‌ها
+Appearance,ظاهر
+Arrange,مرتب‌سازی
+Arranging,در حال مرتب‌سازی
+Background Tasks,کارهای پس‌زمینه
+Clear Customizations,پاک کردن تنظیمات سفارشی
+Collapse sidebar,جمع کردن نوار کناری
+Expand sidebar,باز کردن نوار کناری
+Could not load the dock. Please try again.,نوار برنامه‌ها بارگذاری نشد. دوباره تلاش کنید.
+Could not load the sidebar. Please try again.,نوار کناری بارگذاری نشد. دوباره تلاش کنید.
+Could not open My Settings. Please refresh the page.,تنظیمات من باز نشد. صفحه را دوباره بارگذاری کنید.
+Could not open the dock manager. Please refresh the page.,مدیریت نوار برنامه‌ها باز نشد. صفحه را دوباره بارگذاری کنید.
+Could not open the sidebar editor. Please refresh the page.,ویرایشگر نوار کناری باز نشد. صفحه را دوباره بارگذاری کنید.
+Dock updated,نوار برنامه‌ها به‌روز شد
+Dock updated for everyone,نوار برنامه‌ها برای همه به‌روز شد
+Entries,موارد
+Export to app,انتقال به برنامه
+Exported to the app,به برنامه منتقل شد
+For everyone,برای همه
+Just for me,فقط برای من
+Kind,نوع
+Links To,پیوند به
+Manage Dock,مدیریت نوار برنامه‌ها
+Manage {0} Dock,مدیریت نوار برنامه‌های {0}
+Manage {0} Sidebar,مدیریت نوار کناری {0}
+My Settings,تنظیمات من
+My Space,فضای من
+Nothing left to navigate to,موردی برای نمایش باقی نمانده است
+Nothing on the dock,نوار برنامه‌ها خالی است
+Nothing on the sidebar,نوار کناری خالی است
+Open the app dock,باز کردن نوار برنامه‌ها
+Pick something for it to open.,انتخاب کنید چه چیزی باز شود.
+Rename Entry,تغییر نام مورد
+Reset for everyone,بازنشانی برای همه
+Reset to Standard,بازگشت به حالت پیش‌فرض
+Print Format {0} not available; using default,قالب چاپ {0} در دسترس نیست. قالب پیش‌فرض استفاده می‌شود.
+Report generation failed,تهیه گزارش انجام نشد
+Report generation failed {0},تهیه گزارش انجام نشد، {0}
+Set the filters and generate a new one.,فیلترها را تنظیم کنید و گزارش جدیدی بگیرید.
+Something went wrong. Contact your System Manager.,خطایی رخ داد. با مدیر سیستم تماس بگیرید.
+This is a background report,این گزارش در پس‌زمینه تهیه می‌شود
+View Details,مشاهده جزئیات
+Configure,پیکربندی
+Application of Funds (Assets),دارایی‌ها,Persian Account
+Current Assets,دارایی‌های جاری,Persian Account
+Accounts Receivable,حساب‌های دریافتنی,Persian Account
+Debtors,بدهکاران,Persian Account
+Bank Accounts,حساب‌های بانکی,Persian Account
+Cash In Hand,موجودی نقدی صندوق,Persian Account
+Cash,وجه نقد,Persian Account
+Loans and Advances (Assets),وام‌های پرداختی و پیش‌پرداخت‌ها,Persian Account
+Employee Advances,مساعده کارکنان,Persian Account
+Securities and Deposits,اوراق بهادار و سپرده‌ها,Persian Account
+Earnest Money,بیعانه,Persian Account
+Prepaid Expenses,پیش‌پرداخت هزینه‌ها,Persian Account
+Short-term Investments,سرمایه‌گذاری‌های کوتاه‌مدت,Persian Account
+Stock Assets,موجودی مواد و کالا,Persian Account
+Stock In Hand,موجودی انبار,Persian Account
+Tax Assets,دارایی‌های مالیاتی,Persian Account
+Fixed Assets,دارایی‌های ثابت,Persian Account
+Capital Equipment,تجهیزات سرمایه‌ای,Persian Account
+Electronic Equipment,تجهیزات الکترونیکی,Persian Account
+Furniture and Fixtures,اثاثه و منصوبات,Persian Account
+Office Equipment,تجهیزات اداری,Persian Account
+Plants and Machineries,تأسیسات و ماشین‌آلات,Persian Account
+Buildings,ساختمان‌ها,Persian Account
+Software,نرم‌افزار,Persian Account
+Accumulated Depreciation,استهلاک انباشته,Persian Account
+CWIP Account,دارایی‌های در جریان تکمیل,Persian Account
+Investments,سرمایه‌گذاری‌ها,Persian Account
+Temporary Accounts,حساب‌های موقت,Persian Account
+Temporary Opening,حساب موقت افتتاحیه,Persian Account
+Expenses,هزینه‌ها,Persian Account
+Direct Expenses,هزینه‌های مستقیم,Persian Account
+Stock Expenses,هزینه‌های موجودی کالا,Persian Account
+Cost of Goods Sold,بهای تمام‌شده کالای فروش‌رفته,Persian Account
+Expenses Included In Asset Valuation,هزینه‌های منظورشده در بهای دارایی,Persian Account
+Expenses Included In Valuation,هزینه‌های منظورشده در بهای موجودی,Persian Account
+Stock Adjustment,تعدیل موجودی,Persian Account
+Indirect Expenses,هزینه‌های غیرمستقیم,Persian Account
+Administrative Expenses,هزینه‌های اداری,Persian Account
+Commission on Sales,پورسانت فروش,Persian Account
+Depreciation,استهلاک,Persian Account
+Entertainment Expenses,هزینه‌های پذیرایی,Persian Account
+Freight and Forwarding Charges,هزینه‌های حمل و ارسال,Persian Account
+Legal Expenses,هزینه‌های حقوقی,Persian Account
+Marketing Expenses,هزینه‌های بازاریابی,Persian Account
+Miscellaneous Expenses,هزینه‌های متفرقه,Persian Account
+Office Maintenance Expenses,هزینه‌های نگهداری دفتر,Persian Account
+Office Rent,اجاره دفتر,Persian Account
+Postal Expenses,هزینه‌های پستی,Persian Account
+Print and Stationery,چاپ و لوازم‌التحریر,Persian Account
+Round Off,اختلاف گرد کردن مبالغ,Persian Account
+Salary,حقوق و دستمزد,Persian Account
+Sales Expenses,هزینه‌های فروش,Persian Account
+Telephone Expenses,هزینه تلفن,Persian Account
+Travel Expenses,هزینه‌های سفر,Persian Account
+Utility Expenses,هزینه آب، برق و گاز,Persian Account
+Write Off,حذف از دفاتر,Persian Account
+Exchange Gain/Loss,سود و زیان تسعیر ارز,Persian Account
+Interest Expense,هزینه بهره,Persian Account
+Bank Charges,کارمزدهای بانکی,Persian Account
+Gain/Loss on Asset Disposal,سود و زیان واگذاری دارایی,Persian Account
+Impairment,کاهش ارزش دارایی,Persian Account
+Tax Expense,هزینه مالیات,Persian Account
+Income,درآمدها,Persian Account
+Direct Income,درآمدهای مستقیم,Persian Account
+Sales,فروش,Persian Account
+Service,درآمد خدمات,Persian Account
+Indirect Income,درآمدهای غیرمستقیم,Persian Account
+Interest Income,درآمد بهره,Persian Account
+Interest on Fixed Deposits,سود سپرده‌های مدت‌دار,Persian Account
+Source of Funds (Liabilities),بدهی‌ها,Persian Account
+Current Liabilities,بدهی‌های جاری,Persian Account
+Accounts Payable,حساب‌های پرداختنی,Persian Account
+Creditors,بستانکاران,Persian Account
+Payroll Payable,حقوق و دستمزد پرداختنی,Persian Account
+Accrued Expenses,هزینه‌های پرداختنی,Persian Account
+Customer Advances,پیش‌دریافت از مشتریان,Persian Account
+Stock Liabilities,بدهی‌های مربوط به موجودی کالا,Persian Account
+Stock Received But Not Billed,کالای دریافت‌شده بدون فاکتور,Persian Account
+Asset Received But Not Billed,دارایی دریافت‌شده بدون فاکتور,Persian Account
+Duties and Taxes,مالیات و عوارض,Persian Account
+Short-term Provisions,ذخایر کوتاه‌مدت,Persian Account
+Loans (Liabilities),وام‌های دریافتی,Persian Account
+Secured Loans,وام‌های با وثیقه,Persian Account
+Unsecured Loans,وام‌های بدون وثیقه,Persian Account
+Bank Overdraft Account,اضافه‌برداشت بانکی,Persian Account
+Non-Current Liabilities,بدهی‌های غیرجاری,Persian Account
+Long-term Provisions,ذخایر بلندمدت,Persian Account
+Employee Benefits Obligation,تعهدات مزایای کارکنان,Persian Account
+Equity,حقوق صاحبان سهام,Persian Account
+Capital Stock,سرمایه سهام,Persian Account
+Dividends Paid,سود سهام پرداخت‌شده,Persian Account
+Opening Balance Equity,مانده افتتاحیه حقوق صاحبان سهام,Persian Account
+Retained Earnings,سود انباشته,Persian Account
+Revaluation Surplus,مازاد تجدید ارزیابی,Persian Account
+VAT,مالیات بر ارزش افزوده,Persian Account
+A ledger in your chart of accounts that entries are posted to.,حسابی از سرفصل‌های حسابداری که گردش بدهکار و بستانکار در آن ثبت می‌شود.
+Groups accounts into the lines your financial statements show.,حساب‌ها را بر اساس ردیف‌های صورت‌های مالی گروه‌بندی می‌کند.
+"An extra way to tag entries, like branch or region, beyond cost centers.",برای تفکیک ثبت‌های حسابداری بر اساس مواردی مانند شعبه یا منطقه، علاوه بر مرکز هزینه.
+A date range you can close so no one posts into it.,بازه‌ای که با بستن آن، امکان ثبت سند در آن دوره متوقف می‌شود.
+A bank you or your customers and suppliers hold accounts with.,بانکی که شما، مشتریان یا تأمین‌کنندگان نزد آن حساب دارید.
+A bank account of yours or of a customer or supplier.,حساب بانکی شرکت، مشتری یا تأمین‌کننده.
+"A finer grouping of bank accounts, like savings or current.",زیرگروه حساب بانکی، مانند پس‌انداز یا جاری.
+"A grouping of bank accounts, like checking or credit card.",گروه حساب بانکی، مانند حساب جاری یا کارت اعتباری.
+"A guarantee a bank gives on your behalf, or on a customer's or supplier's.",ضمانت‌نامه‌ای که بانک به درخواست شما، مشتری یا تأمین‌کننده صادر می‌کند.
+Bring in a bank statement to match its lines against your books.,صورتحساب بانکی را وارد کنید تا گردش آن را با دفاتر تطبیق دهید.
+"A line from your bank statement, ready to be matched with a payment.",ردیفی از صورتحساب بانکی که می‌توانید با دریافت یا پرداخت متناظر تطبیق دهید.
+How much a cost center or project may spend over a fiscal year.,سقف هزینه مجاز یک مرکز هزینه یا پروژه در سال مالی.
+Where each detail goes when you print on your bank's cheque.,محل چاپ هر یک از مشخصات چک روی برگه چک بانک.
+"A part of your business you track income and expenses for, like a branch or product line.",بخشی از کسب‌وکار، مانند شعبه یا خط تولید، که درآمد و هزینه آن را جداگانه پیگیری می‌کنید.
+Splits one cost center's amounts across others by percentage.,مبالغ یک مرکز هزینه را به نسبت درصدهای تعیین‌شده بین مراکز دیگر تقسیم می‌کند.
+A code customers enter to get a discount from a pricing rule.,کدی که مشتری برای استفاده از تخفیف تعیین‌شده در قاعده قیمت‌گذاری وارد می‌کند.
+A reminder to a customer about an overdue invoice.,یادآوری به مشتری بابت فاکتوری که از سررسید آن گذشته است.
+The wording and fee for a kind of payment reminder.,متن و کارمزد یک نوع یادآوری پرداخت.
+Restates foreign currency balances at today's exchange rate.,مانده حساب‌های ارزی را با نرخ روز محاسبه می‌کند.
+"A separate set of books, for example to depreciate assets under another rule.",مجموعه دفاتر جداگانه، برای مثال برای محاسبه استهلاک به روشی دیگر.
+The rows and formulas of a custom financial statement.,ردیف‌ها و فرمول‌های یک صورت مالی سفارشی.
+The year your books are kept and closed for.,سالی که حساب‌ها در آن ثبت و در پایان آن بسته می‌شوند.
+Raise money against unpaid sales invoices.,تأمین مالی در مقابل فاکتورهای فروش وصول‌نشده.
+Tax rates for items that are taxed differently from the rest.,نرخ‌های مالیات کالاهایی که مشمول نرخ متفاوتی هستند.
+"A direct entry in your books, for anything without its own form.",ثبت مستقیم در دفاتر برای رویدادهایی که فرم جداگانه ندارند.
+A saved set of accounts to start journal entries from.,مجموعه حساب‌های از پیش تعیین‌شده برای ثبت سند حسابداری.
+Combine two or more accounts into one.,دو یا چند حساب را در یک حساب ادغام می‌کند.
+Points a customer earned or spent under a loyalty program.,امتیازهایی که مشتری در طرح وفاداری کسب یا مصرف کرده است.
+Rewards customers with points they can spend on later purchases.,مشتری امتیاز می‌گیرد و می‌تواند در خریدهای بعدی از آن استفاده کند.
+"A way you pay or get paid, like cash, bank transfer or card.",شیوه دریافت یا پرداخت، مانند نقد، انتقال بانکی یا کارت.
+Spreads a yearly budget or target across months for seasonal businesses.,بودجه یا هدف سالانه را متناسب با فعالیت فصلی بین ماه‌ها تقسیم می‌کند.
+"Money you received or paid, matched against invoices.",مبالغ دریافتی یا پرداختی و تطبیق آن‌ها با فاکتورها.
+A batch of payments to send to your bank.,مجموعه‌ای از پرداخت‌ها برای ارسال به بانک.
+"Ask a customer to pay, by email with a payment link.",درخواست پرداخت از مشتری از طریق ایمیل حاوی پیوند پرداخت.
+"When part of an invoice is due, like 50% in 30 days.",سررسید پرداخت بخشی از فاکتور، مثلاً 50٪ مبلغ طی 30 روز.
+A set of payment terms to apply to invoices and orders.,مجموعه شرایط پرداخت قابل استفاده در سفارش‌ها و فاکتورها.
+Closes a fiscal year by moving its profit or loss to equity.,با انتقال سود یا زیان دوره به حقوق صاحبان سهام، سال مالی را می‌بندد.
+Closes a POS shift and totals what was collected.,شیفت صندوق فروش را می‌بندد و مبالغ دریافتی را جمع می‌کند.
+A sale made at the point of sale.,فروشی که در صندوق فروش ثبت می‌شود.
+Shows which POS invoices were merged into a sales invoice.,نشان می‌دهد کدام فاکتورهای صندوق در یک فاکتور فروش ادغام شده‌اند.
+Opens a POS shift with the cash in the drawer.,شیفت صندوق را با ثبت موجودی نقدی ابتدای شیفت آغاز می‌کند.
+"Settings for a point of sale, like its warehouse, price list and payment methods.",تنظیمات صندوق فروش، مانند انبار، فهرست قیمت و روش‌های پرداخت.
+Changes a price or gives a discount when its conditions are met.,در صورت برقرار بودن شرایط، قیمت را تغییر می‌دهد یا تخفیف اعمال می‌کند.
+Books deferred revenue or expense for a period.,درآمد یا هزینه انتقال‌یافته به این دوره را ثبت می‌کند.
+Matches payments to invoices in the background.,پرداخت‌ها را در پس‌زمینه با فاکتورها تطبیق می‌دهد.
+Emails customers their statements on a schedule.,صورت‌حساب مشتریان را طبق برنامه زمانی برایشان ایمیل می‌کند.
+"A set of discounts and free items, like buy two get one free.",مجموعه‌ای از تخفیف‌ها و کالاهای هدیه، مانند خرید 2 عدد و دریافت 1 عدد رایگان.
+A bill from a supplier for what you bought.,فاکتور تأمین‌کننده بابت کالا یا خدماتی که خریده‌اید.
+"The taxes and charges, like shipping or insurance, to add to purchases.",مالیات و هزینه‌هایی مانند حمل و بیمه که به مبلغ خرید اضافه می‌شوند.
+Rebuilds the ledger entries of transactions that were posted wrongly.,ثبت‌های دفتر کل را برای تراکنش‌هایی که اشتباه ثبت شده‌اند بازسازی می‌کند.
+Rebuilds the payment ledger so outstanding amounts are right again.,دفتر پرداخت‌ها را بازسازی می‌کند تا مانده‌های تسویه‌نشده درست محاسبه شوند.
+A bill to a customer for what you sold.,فاکتوری که بابت فروش کالا یا خدمات برای مشتری صادر می‌کنید.
+"The taxes and charges, like shipping or insurance, to add to sales.",مالیات و هزینه‌هایی مانند حمل و بیمه که به مبلغ فروش اضافه می‌شوند.
+"A record of shares issued, bought back or moved between shareholders.",ثبت انتشار، بازخرید یا انتقال سهام بین سهام‌داران.
+"A class of shares, like equity or preference.",نوع سهام، مانند سهام عادی یا ممتاز.
+A person or company that owns shares in your company.,شخص یا شرکتی که مالک بخشی از سهام شرکت شماست.
+Works out the shipping charge on a sale or purchase.,هزینه حمل سفارش خرید یا فروش را محاسبه می‌کند.
+Bills a customer or supplier for the same things on a schedule.,برای کالا یا خدمات تکراری مشتری یا تأمین‌کننده، طبق برنامه زمانی فاکتور صادر می‌کند.
+"What a subscription bills for, and at what price.",موضوع و مبلغ صورتحساب دوره‌ای اشتراک.
+"Picks the right tax template for a customer, supplier or address.",الگوی مالیاتی متناسب با مشتری، تأمین‌کننده یا نشانی را تعیین می‌کند.
+Applies a tax template automatically when its conditions match.,در صورت برقراری شرایط، الگوی مالیاتی را خودکار اعمال می‌کند.
+"Rates and thresholds for tax withheld on payments, like TDS.",نرخ‌ها و حدنصاب‌های کسر مالیات از پرداخت‌ها، مانند مالیات تکلیفی.
+A group of tax withholding categories that apply together.,گروهی از انواع مالیات تکلیفی که با هم اعمال می‌شوند.
+Undo a payment's match against invoices.,تطبیق یک پرداخت با فاکتورها را لغو می‌کند.
+"Something your business owns and uses over time, like a machine or a laptop.",دارایی متعلق به شرکت که مدتی از آن استفاده می‌شود، مانند دستگاه یا لپ‌تاپ.
+"Turns stock items or services into an asset, or one asset into another.",کالا یا خدمات را به دارایی یا یک دارایی را به دارایی دیگری تبدیل می‌کند.
+Groups assets that share accounts and depreciation rules.,دارایی‌هایی با حساب‌ها و قواعد استهلاک یکسان را گروه‌بندی می‌کند.
+"When an asset depreciates, and by how much.",زمان و مبلغ استهلاک دارایی را نشان می‌دهد.
+"The upkeep tasks an asset needs, and who does them.",کارهای لازم برای نگهداری دارایی و افراد مسئول آن‌ها.
+A record of maintenance done on an asset.,سوابق کارهای انجام‌شده برای نگهداری دارایی.
+The people responsible for maintaining assets.,افراد مسئول نگهداری دارایی‌ها.
+Moves an asset to another location or person.,انتقال دارایی به محل یا تحویل‌گیرنده دیگر.
+"A repair made to an asset, and what it cost.",تعمیر انجام‌شده روی دارایی و هزینه آن.
+"Changes how many shifts an asset works, which changes its depreciation.",تغییر تعداد شیفت‌های کارکرد دارایی و اثر آن بر استهلاک.
+How much faster an asset depreciates on a given shift.,ضریب افزایش استهلاک دارایی در یک شیفت مشخص.
+Changes an asset's value outside its depreciation.,تغییر ارزش دارایی به دلایلی غیر از استهلاک.
+A place where your assets are kept.,محل نگهداری دارایی‌ها.
+The result of creating or submitting many documents at once.,نتیجه ایجاد یا ثبت نهایی چندین سند به‌صورت هم‌زمان.
+An order you place with a supplier.,سفارشی که برای تأمین‌کننده ثبت می‌کنید.
+Ask suppliers for prices on the items you need.,از تأمین‌کنندگان برای اقلام موردنیاز استعلام قیمت بگیرید.
+A company or person you buy goods or services from.,شخص یا شرکتی که از او کالا یا خدمات می‌خرید.
+Prices a supplier offered you.,قیمت‌هایی که تأمین‌کننده به شما پیشنهاد داده است.
+Rates a supplier over time on criteria you choose.,عملکرد تأمین‌کننده را در طول زمان بر اساس معیارهای انتخابی ارزیابی می‌کند.
+"Something a supplier is scored on, like on-time delivery.",معیاری برای ارزیابی تأمین‌کننده، مانند تحویل به‌موقع.
+"A band of scores, and what happens to suppliers in it.",بازه امتیاز و اقداماتی که برای تأمین‌کنندگان آن بازه انجام می‌شود.
+A value a scorecard criterion is calculated from.,مقداری که در محاسبه معیار ارزیابی تأمین‌کننده به کار می‌رود.
+"A channel customers reach you on, like a phone line.",راه ارتباط مشتری با شما، مانند خط تلفن.
+A meeting booked with a lead or customer.,قرار ملاقات با مشتری بالقوه یا فعلی.
+"A marketing campaign, to see which leads and sales it brought in.",فعالیت بازاریابی و پیگیری مشتریان بالقوه و فروش حاصل از آن.
+"An agreement with a customer, supplier or employee.",توافق با مشتری، تأمین‌کننده یا کارمند.
+A series of emails sent to leads or contacts on a schedule.,مجموعه ایمیل‌هایی که طبق برنامه زمانی برای مشتریان بالقوه یا مخاطبان ارسال می‌شوند.
+Someone who might buy from you.,شخصی که ممکن است از شما خرید کند.
+A potential sale to a lead or customer.,فرصت فروش به مشتری بالقوه یا فعلی.
+"A company you are trying to win as a customer, with its leads.",شرکتی که در تلاش برای جذب آن هستید و مخاطبان بالقوه آن.
+"A step in your sales process, like qualification or negotiation.",مرحله‌ای از فرایند فروش، مانند ارزیابی اولیه یا مذاکره.
+"A published list of codes, like units or tax categories, used in e-invoicing.",فهرست کدهای منتشرشده برای صورتحساب الکترونیکی، مانند واحدها یا گروه‌های مالیاتی.
+A code from a code list and what it maps to.,کدی از فهرست کدها و معادل آن در سیستم.
+Planned visits to service what a customer bought.,بازدیدهای برنامه‌ریزی‌شده برای سرویس کالای خریداری‌شده توسط مشتری.
+A visit to service or repair what a customer bought.,بازدید برای سرویس یا تعمیر کالای خریداری‌شده توسط مشتری.
+An agreement to buy or sell an item at a fixed price over a period.,توافق خرید یا فروش کالا با قیمت ثابت در یک بازه زمانی.
+The materials and operations it takes to make an item.,مواد و عملیات لازم برای ساخت یک محصول.
+"Build a multi-level BOM by hand or from a CAD design, plan its operations, and create the BOMs.",فهرست مواد چندسطحی را دستی یا از روی نقشه طراحی کنید، عملیات آن را برنامه‌ریزی و فهرست‌ها را ایجاد کنید.
+The progress of a BOM replacement or cost update.,روند جایگزینی فهرست مواد یا به‌روزرسانی هزینه آن.
+"Time a workstation stood idle, and why.",مدت و علت توقف ایستگاه کاری.
+The work done for one operation of a work order.,کار انجام‌شده در یک مرحله از دستور تولید.
+"How much of each item to make, and when.",مقدار و زمان تولید هر محصول.
+"A step in making an item, like cutting or assembly.",مرحله‌ای از ساخت محصول، مانند برش یا مونتاژ.
+A view of your workstations and what each is doing.,نمای ایستگاه‌های کاری و فعالیت فعلی هرکدام.
+Plans the work orders and materials needed for your demand.,دستورهای تولید و مواد لازم را بر اساس تقاضا برنامه‌ریزی می‌کند.
+The order of operations to make an item.,ترتیب انجام عملیات برای ساخت محصول.
+"How much you expect to sell, to plan production.",مقدار فروش مورد انتظار برای برنامه‌ریزی تولید.
+An order to make a quantity of an item.,دستور ساخت مقدار مشخصی از یک محصول.
+A machine or place where operations are done.,دستگاه یا محلی که عملیات در آن انجام می‌شود.
+"A kind of workstation, with its costs.",نوع ایستگاه کاری و هزینه‌های مربوط به آن.
+What an employee costs and bills per hour for an activity.,هزینه ساعتی کارمند و نرخ صورتحساب او برای یک فعالیت.
+"A kind of work you track time against, like design or support.",نوع کاری که زمان آن را ثبت می‌کنید، مانند طراحی یا پشتیبانی.
+"A piece of work with tasks, time and costs.",مجموعه‌ای از کارها با زمان و هزینه مشخص.
+A set of tasks to start new projects from.,مجموعه وظایف اولیه برای شروع پروژه‌های جدید.
+"A grouping of projects, like internal or external.",گروه‌بندی پروژه‌ها، مانند داخلی یا خارجی.
+A progress update collected from the project team.,گزارش پیشرفت کار که از اعضای تیم پروژه دریافت می‌شود.
+"A piece of work to be done, often part of a project.",کاری که باید انجام شود و معمولاً بخشی از یک پروژه است.
+"A grouping of tasks, like bug or feature.",گروه‌بندی وظایف، مانند رفع اشکال یا افزودن قابلیت.
+"Time spent on tasks and activities, to bill or cost.",زمان صرف‌شده برای وظایف و فعالیت‌ها جهت محاسبه هزینه یا صدور صورتحساب.
+Something that did not meet your quality standard.,موردی که با استاندارد کیفیت شما مطابقت ندارد.
+What you did to fix or prevent a quality problem.,اقدامی برای رفع مشکل کیفیت یا جلوگیری از آن.
+Feedback on your quality from a customer or employee.,نظر مشتری یا کارمند درباره کیفیت.
+The questions to ask when collecting quality feedback.,پرسش‌هایی برای دریافت بازخورد درباره کیفیت.
+"Something you measure and improve on a schedule, like on-time delivery.",هدفی مانند تحویل به‌موقع که در بازه‌های منظم اندازه‌گیری و بهبود داده می‌شود.
+"A meeting to review quality, with its agenda and minutes.",جلسه بررسی کیفیت همراه با دستور جلسه و صورت‌جلسه.
+The steps of a process you follow to keep quality in check.,مراحل فرایندی که برای کنترل کیفیت دنبال می‌کنید.
+A periodic check of how a quality goal is going.,بررسی دوره‌ای میزان دستیابی به هدف کیفیت.
+A certificate that lets you withhold less tax from a supplier.,گواهی مجاز بودن کسر مالیات کمتر از پرداخت به تأمین‌کننده.
+The VAT accounts to report in the South Africa VAT audit report.,حساب‌های مالیات بر ارزش افزوده برای گزارش حسابرسی مالیاتی آفریقای جنوبی.
+A company or person you sell goods or services to.,شخص یا شرکتی که کالا یا خدمات به او می‌فروشید.
+Sells several items together as one item.,چند کالا را در قالب یک محصول می‌فروشید.
+Prices you offer a customer or lead.,قیمت‌های پیشنهادی شما به مشتری فعلی یا بالقوه.
+A customer's confirmed order.,سفارش تأییدشده مشتری.
+Requires approval for transactions above a limit.,برای تراکنش‌های بالاتر از سقف مشخص، تأیید می‌خواهد.
+A branch of your company.,یکی از شعب شرکت.
+A brand your items are sold under.,نام تجاری کالاهای شما.
+"A legal entity with its own books, like your business or a subsidiary.",شخصیت حقوقی دارای دفاتر مستقل، مانند شرکت شما یا یکی از شرکت‌های تابعه.
+The rate to convert one currency into another.,نرخ تبدیل یک ارز به ارز دیگر.
+"Groups customers, for pricing and reporting.",گروه‌بندی مشتریان برای قیمت‌گذاری و گزارش‌گیری.
+A department of your company.,یکی از واحدهای سازمانی شرکت.
+"A job title, like manager or accountant.",عنوان شغلی، مانند مدیر یا حسابدار.
+A regular email summing up how the business is doing.,ایمیل دوره‌ای حاوی خلاصه عملکرد کسب‌وکار.
+The holidays and weekly offs of a company or employee.,تعطیلات و روزهای استراحت هفتگی شرکت یا کارمند.
+"Groups items, for pricing, defaults and reporting.",گروه‌بندی کالاها برای قیمت‌گذاری، تنظیم مقادیر پیش‌فرض و گزارش‌گیری.
+"A distributor, dealer or reseller who sells for you on commission.",توزیع‌کننده، نماینده یا فروشنده‌ای که در ازای پورسانت برای شما می‌فروشد.
+"Someone who sells for you, with targets and commission.",فروشنده و اطلاعات مربوط به اهداف فروش و پورسانت او.
+"Groups suppliers, for terms and reporting.",گروه‌بندی تأمین‌کنندگان برای تعیین شرایط همکاری و گزارش‌گیری.
+"Standard terms to add to quotes, orders and invoices.",شرایط استاندارد قابل درج در پیش‌فاکتورها، سفارش‌ها و فاکتورها.
+"A region you sell in, to group customers and set targets.",منطقه فروش برای گروه‌بندی مشتریان و تعیین اهداف.
+"Deletes a company's transactions, keeping its masters.",تراکنش‌های شرکت را حذف می‌کند و اطلاعات پایه را نگه می‌دارد.
+"A unit you measure items in, like kg or box.",واحد اندازه‌گیری کالا، مانند کیلوگرم یا جعبه.
+"How many of one unit make another, like 1000 g in a kg.",نسبت تبدیل دو واحد، مانند 1000 گرم در هر کیلوگرم.
+A group of units of an item made or received together.,گروهی از یک کالا که با هم تولید یا دریافت شده‌اند.
+The tariff code an item is declared under at customs.,کد تعرفه‌ای که کالا با آن به گمرک اظهار می‌شود.
+Items shipped to a customer.,کالاهای ارسال‌شده برای مشتری.
+A vehicle's route to deliver to several customers.,مسیر یک خودرو برای تحویل کالا به چند مشتری.
+"An extra way to tag stock, like a rack or bin.",مشخصه‌ای برای تفکیک موجودی، مانند قفسه یا جایگاه.
+"A product or service you buy, sell or keep in stock.",کالا یا خدمتی که می‌خرید، می‌فروشید یا در انبار نگه می‌دارید.
+An item you can use in place of another.,کالایی که می‌توانید جایگزین کالای دیگری کنید.
+"A property item variants differ by, like size or colour.",ویژگی متمایزکننده انواع یک کالا، مانند اندازه یا رنگ.
+How long it takes to get or make an item.,مدت لازم برای تأمین یا تولید کالا.
+The price of an item in a price list.,قیمت یک کالا در فهرست قیمت.
+"The planned cost of an item, to compare with what it actually cost.",هزینه پیش‌بینی‌شده کالا برای مقایسه با هزینه واقعی.
+"Adds freight, duty and other charges to the cost of received items.",کرایه حمل، عوارض و سایر هزینه‌ها را به بهای کالای دریافتی اضافه می‌کند.
+A company that makes the items you buy or sell.,شرکتی که کالای مورد خرید یا فروش شما را تولید می‌کند.
+"A request to buy, transfer or make items.",درخواست خرید، انتقال یا تولید کالا.
+The contents and weight of each package in a delivery.,محتویات و وزن هر بسته در یک محموله.
+The items and quantities to pick from the warehouse.,فهرست کالاها و مقدار هرکدام برای برداشت از انبار.
+"A set of item prices for buying, selling or both.",مجموعه قیمت‌های خرید، فروش یا هر دو.
+Items received from a supplier.,کالاهای دریافت‌شده از تأمین‌کننده.
+Which warehouse received items go to.,انبار مقصد کالاهای دریافتی را تعیین می‌کند.
+Checks an item against its quality parameters.,کالا را بر اساس معیارهای کیفیت آن بررسی می‌کند.
+"Something an item is checked for, like weight or colour.",مشخصه‌ای که هنگام بازرسی کالا بررسی می‌شود، مانند وزن یا رنگ.
+A grouping of inspection parameters.,گروه‌بندی معیارهای بازرسی.
+The parameters to check an item for.,معیارهایی که در بازرسی کالا بررسی می‌شوند.
+Recalculates stock values after a backdated change.,پس از تغییر با تاریخ گذشته، ارزش موجودی را دوباره محاسبه می‌کند.
+The serial numbers and batches moved in a transaction.,شماره سریال‌ها و سری‌های ساخت جابه‌جاشده در یک تراکنش.
+"A single unit of an item, tracked by its own number.",یک واحد کالا که با شماره اختصاصی آن ردیابی می‌شود.
+A parcel you send through a carrier.,بسته‌ای که از طریق شرکت حمل‌ونقل ارسال می‌کنید.
+A parcel size you ship often.,اندازه بسته‌ای که مرتب ارسال می‌کنید.
+Closes stock balances for a period so reports run faster.,مانده موجودی دوره را می‌بندد تا گزارش‌ها سریع‌تر اجرا شوند.
+"Moves, receives, issues or manufactures stock.",ثبت انتقال، ورود، خروج یا تولید کالا در انبار.
+"A kind of stock entry, like material transfer or manufacture.",نوع سند انبار، مانند انتقال مواد یا تولید.
+Sets stock quantities and values to what is actually in your warehouses.,مقدار و ارزش موجودی ثبت‌شده را با موجودی واقعی انبارها تطبیق می‌دهد.
+Stock set aside for a sales order or production.,موجودی کنار گذاشته‌شده برای سفارش فروش یا تولید.
+"A grouping of units, like weight or length.",گروه واحدهای اندازه‌گیری، مانند وزن یا طول.
+A place where you keep stock.,محل نگهداری موجودی کالا.
+"A grouping of warehouses, like transit or store.",گروه‌بندی انبارها، مانند انبار بین‌راهی یا فروشگاه.
+The materials a subcontractor uses to make an item for you.,موادی که پیمانکار برای ساخت محصول شما مصرف می‌کند.
+An order to make items for a customer from materials they send.,سفارش ساخت محصول برای مشتری با موادی که او ارسال می‌کند.
+An order for a subcontractor to make items from your materials.,سفارش ساخت محصول به پیمانکار با مواد اولیه شما.
+Items received from a subcontractor.,کالاهای دریافت‌شده از پیمانکار.
+A problem or question raised by a customer.,مشکل یا پرسشی که مشتری مطرح کرده است.
+How urgent an issue is.,میزان فوریت یک درخواست.
+"A grouping of issues, like billing or technical.",گروه‌بندی درخواست‌ها، مانند مالی یا فنی.
+How fast issues must be answered and resolved.,مهلت پاسخ‌گویی و رفع مشکلات را تعیین می‌کند.
+A customer's claim to repair or replace an item under warranty.,درخواست مشتری برای تعمیر یا تعویض کالای دارای ضمانت.
+A phone call made or received.,تماس تلفنی ورودی یا خروجی.
+"Who answers incoming calls, and when.",تعیین می‌کند چه کسی و در چه زمانی پاسخ‌گوی تماس‌های ورودی است.
+"A grouping of calls, like sales or support.",گروه‌بندی تماس‌ها، مانند فروش یا پشتیبانی.
+"Your calling preferences, like when you take calls.",تنظیمات دلخواه شما برای تماس، مانند زمان پاسخ‌گویی.
+Bring every entry back onto the dock.,همه موارد را به نوار برنامه‌ها برگردانید.
+Drag to reorder. The eye takes an entry off the dock.,برای تغییر ترتیب، موارد را بکشید. با نماد چشم می‌توانید هر مورد را پنهان کنید.
+"Draw it as a row with its entries nested under it, rather than as a heading over them.",آن را به‌صورت یک ردیف با زیرمجموعه‌های تو‌در‌تو نمایش دهید.
+Drop this arrangement and go back to {0}.,این چیدمان را کنار بگذارید و به {0} برگردید.
+Everyone is back on the dock this app ships,نوار برنامه‌ها برای همه به چیدمان اولیه برنامه بازگشت
+How it reads on the rail.,نامی که در نوار نمایش داده می‌شود.
+Its sidebar is derived from the module that owns it.,نوار کناری از ماژول مربوط به آن گرفته می‌شود.
+Leave it empty to keep the one it inherits.,برای استفاده از مقدار پیش‌فرض، این کادر را خالی بگذارید.
+Leaves the desk. It has no sidebar.,خارج از محیط کار باز می‌شود و نوار کناری ندارد.
+Opens the module's home and shows its sidebar.,صفحه اصلی ماژول را همراه با نوار کناری آن باز می‌کند.
+Ship this off by default,به‌طور پیش‌فرض غیرفعال باشد
+Ship with the app,همراه برنامه ارائه شود
+Sidebar is no longer shipped with {0},نوار کناری دیگر همراه {0} ارائه نمی‌شود
+Sidebar reset for everyone,نوار کناری برای همه بازنشانی شد
+Sidebar reset to the site's,نوار کناری به چیدمان سایت بازگشت
+Sidebar saved to its app,نوار کناری در برنامه ذخیره شد
+Sidebar updated,نوار کناری به‌روز شد
+Sidebar updated for everyone,نوار کناری برای همه به‌روز شد
+Start Closed,در ابتدا بسته باشد
+The dock as this arrangement leaves it.,پیش‌نمایش نوار برنامه‌ها با این چیدمان.
+The sidebar as this arrangement leaves it.,پیش‌نمایش نوار کناری با این چیدمان.
+There is already a section called {0}.,بخشی به نام {0} از قبل وجود دارد.
+This app has nothing to arrange,در این برنامه موردی برای چیدمان وجود ندارد
+This module has nothing to arrange,در این ماژول موردی برای چیدمان وجود ندارد
+Web address,نشانی وب
+What it opens,مقصد
+app ships this off,در برنامه به‌طور پیش‌فرض غیرفعال است
+the app,برنامه
+the sidebar generated from this module's contents,نوار کناری ساخته‌شده از محتوای این ماژول
+the site's,چیدمان سایت
+what the apps ship,چیدمان پیش‌فرض برنامه‌ها
+{0} is already on the sidebar,{0} از قبل در نوار کناری است
+{0} is back to standard,{0} به حالت پیش‌فرض بازگشت
+{0} of this app's modules are on no tier at all,{0} ماژول این برنامه در هیچ سطحی قرار ندارند
+"{0} was hidden, and is back on the sidebar",{0} پنهان بود و به نوار کناری بازگشت
+Configure search settings,تنظیم جستجو
+Frappe Framework Version,نسخه چارچوب فراپه
+No other document types.,نوع سند دیگری وجود ندارد.
+No pinned document types.,نوع سندی سنجاق نشده است.
+Open Source applications for the web.,برنامه‌های متن‌باز تحت وب.
+Open {0} Workspace,باز کردن فضای کاری {0}
+Pinned,سنجاق‌شده
+Start with # to search by tag,برای جستجو بر اساس برچسب، با # شروع کنید
+Unpin,برداشتن سنجاق
+Use ampersand to match multiple terms,برای جستجوی هم‌زمان چند عبارت از & استفاده کنید
+Visit Frappe Support Portal,مراجعه به سامانه پشتیبانی فراپه
+and {0} more,و {0} مورد دیگر
+Request via Web Form,درخواست از طریق فرم وب
+Do you want to delete {0} along with all linked documents?,آیا می‌خواهید {0} و همه اسناد مرتبط با آن را حذف کنید؟
+No permission to '{0}' {1},اجازه «{0}» برای {1} را ندارید
+{0} {1} is linked with the following documents: {2},{0} {1} با این اسناد مرتبط است، {2}
+Edit {0} rows,ویرایش {0} ردیف
+Update {0} rows,به‌روزرسانی {0} ردیف
+Updated {0} selected {1}. Save the form to keep changes.,{0} مورد انتخاب‌شده از {1} به‌روز شد. برای حفظ تغییرات فرم را ذخیره کنید.
+A private workspace is yours alone. Only you can see it.,فقط خودتان می‌توانید فضای کاری خصوصی را ببینید.
+A standard workspace is shipped by the app; changes are saved as customizations.,فضای کاری استاندارد همراه برنامه ارائه می‌شود. تغییرات شما جداگانه ذخیره می‌شود.
+A standard workspace stays in the module that ships it.,فضای کاری استاندارد در ماژول اصلی خود باقی می‌ماند.
+Add {0} to a module,افزودن {0} به یک ماژول
+Added {0} to {1},{0} به {1} اضافه شد
+Click on the {0} menu to edit,برای ویرایش، روی منوی {0} کلیک کنید
+Control who can see this workspace and how it appears.,مشخص کنید چه کسانی این فضای کاری را ببینند و چگونه نمایش داده شود.
+Delete the <b>{0}</b> workspace? This cannot be undone.,آیا فضای کاری <b>{0}</b> حذف شود؟ این کار برگشت‌پذیر نیست.
+Manage Workspaces,مدیریت فضاهای کاری
+No module,بدون ماژول
+No private workspaces yet,هنوز فضای کاری خصوصی ندارید
+No workspaces in this module.,در این ماژول فضای کاری وجود ندارد.
+Only to you,فقط برای شما
+Save Layout,ذخیره چیدمان
+The title of a standard workspace is managed by the app.,عنوان فضای کاری استاندارد را برنامه تعیین می‌کند.
+The workspace list may not load. Please refresh the page.,ممکن است فهرست فضاهای کاری بارگذاری نشود. صفحه را دوباره بارگذاری کنید.
+To a group of users,برای گروهی از کاربران
+To everyone,برای همه
+Users with any of these roles can see this workspace,کاربرانی که یکی از این نقش‌ها را دارند می‌توانند این فضای کاری را ببینند
+Which module's sidebar this workspace appears in,این فضای کاری در نوار کناری کدام ماژول نمایش داده شود
+Who can see this workspace,چه کسانی می‌توانند این فضای کاری را ببینند
+Workspace reset to standard,فضای کاری به حالت پیش‌فرض بازگشت
+Workspace updated,فضای کاری به‌روز شد
+Workspace {0} deleted,فضای کاری {0} حذف شد
+"{0} workspace(s) in this module, which this site owns.",این سایت در این ماژول {0} فضای کاری دارد.
+"{0} workspace(s) in this module, which {1} ships.",در این ماژول {0} فضای کاری از برنامه {1} وجود دارد.

@@ -1,0 +1,12 @@
+/* Frappe's chart island measures labels in an unclassed hidden div. Negative */
+/* left offsets extend RTL scroll bounds. Keep its intrinsic size and top offset. */
+html[dir="rtl"] body > div[style*="left: -9999px"][style*="visibility: hidden"][style*="white-space: pre"] {
+    left: auto !important;
+    right: 0;
+}
+
+/* Allow room for Vazirmatn descenders inside the existing 28px sidebar rows. */
+html[lang="fa"] .body-sidebar .sidebar-item-label {
+    line-height: 1.7;
+    letter-spacing: normal;
+}
