@@ -37,8 +37,8 @@ AMOUNT_FLOATS = {
     )},
 }
 
-# Frappe v16 uses explicit presentation precision as SQL scale when setting
-# length. Only these reviewed exceptions can opt into changing precision.
+# Frappe v16 uses an explicit precision as SQL scale when setting length.
+# Keep the original declared precision for these fields, including zero.
 PRECISION_EXCEPTIONS = {
     "BOM Operation": {"hour_rate": 2},
     "Cashier Closing": {"returns": 2},

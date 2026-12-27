@@ -1,4 +1,4 @@
-"""MariaDB currency capacity. Use Frappe metadata and never reduce stored scale."""
+"""MariaDB currency capacity. Preserve declared precision and reject lossy conversions."""
 import frappe
 from frappe.custom.doctype.property_setter.property_setter import make_property_setter
 from frappe.database.schema import get_definition
@@ -31,12 +31,16 @@ STOCK_VALUES = {
 
 def selected_profile():
     key = frappe.conf.get("frappe_persian_rial_profile", "ledger")
-    if key not in PROFILES and key != "complete":
+    if key not in PROFILES and key not in ("complete", "declared"):
         raise ValueError("Unknown frappe_persian_rial_profile")
     return key
 
 
 def _targets(profile):
+    if profile == "declared":
+        hrms = "hrms" in frappe.get_installed_apps()
+        return {dt: dict.fromkeys(fields, "numeric") for dt, fields in PRECISION_EXCEPTIONS.items()
+                if hrms or dt not in ("Job Applicant", "Job Opening")}
     if profile == "complete":
         from frappe_persian.audit import targets
         return targets()
@@ -55,18 +59,19 @@ def _columns(doctype):
 def _numeric_target(dt, field, scale, complete):
     name = field.fieldname
     length = max(int(field.length or 0), 30, 21 + scale)
+    target_scale = PRECISION_EXCEPTIONS.get(dt, {}).get(name, scale) if complete else scale
     definition = get_definition(field.fieldtype, precision=field.precision, length=length)
-    expected = f"decimal({length},{scale})"
-    if definition.lower() == expected:
-        return {"length": length}
-
-    # Never let Frappe reinterpret an explicit display precision as a
-    # smaller storage scale. This exception also needs a separate site opt-in.
-    reviewed = PRECISION_EXCEPTIONS.get(dt, {}).get(name)
-    if (complete and scale == 9 and reviewed is not None and str(field.precision) == str(reviewed)
-            and get_definition(field.fieldtype, precision=scale, length=length).lower() == expected):
-        return {"precision": scale, "length": length}
-    raise RuntimeError(f"Review scale of {dt}.{name} before widening ({definition})")
+    if definition.lower() != f"decimal({length},{target_scale})":
+        raise RuntimeError(f"Review scale of {dt}.{name} before widening ({definition})")
+    if target_scale < scale:
+        # Only fixed, reviewed identifiers from PRECISION_EXCEPTIONS reach this SQL.
+        # MariaDB rounds DECIMAL exactly. Never move these checks to Python floats.
+        if frappe.db.sql(
+            f"SELECT 1 FROM `tab{dt}` WHERE `{name}` <> ROUND(`{name}`, %s) LIMIT 1",
+            (target_scale,),
+        ):
+            raise RuntimeError(f"Would round existing values in {dt}.{name}")
+    return {"length": length}
 
 
 def _plan(doctype, targets=None):
@@ -99,9 +104,12 @@ def _plan(doctype, targets=None):
             continue
         if kind != "decimal" or field.fieldtype not in ("Currency", "Float"):
             raise RuntimeError(f"Review monetary field {doctype}.{name}")
-        if complete and scale != 9:
+        declared = PRECISION_EXCEPTIONS.get(doctype, {}).get(name)
+        if complete and declared is not None and str(field.precision) != str(declared):
+            raise RuntimeError(f"Review changed precision for {doctype}.{name}")
+        if complete and scale not in (9, declared):
             raise RuntimeError(f"Review nonstandard storage scale for {doctype}.{name}: {scale}")
-        if width - scale < 21:
+        if width - scale < 21 or (complete and declared is not None and width < 30):
             changes[name] = _numeric_target(doctype, field, scale, complete)
         elif complete:
             # updatedb synchronizes the whole table. Don't trust a wide column
@@ -117,7 +125,7 @@ def _changes(targets):
 
 
 def plan(profile="operations"):
-    """Read-only. Complete lists each setter, including any precision changes."""
+    """Read-only preview. Reject any change that would round stored amounts."""
     changes = _changes(_targets(profile))
     if profile == "complete":
         return changes
@@ -135,30 +143,26 @@ def _verify(targets):
         raise RuntimeError(f"Insufficient capacity: {pending}")
 
 
-def _check_precision(todo):
-    exceptions = [f"{dt}.{name}" for dt, fields in todo.items()
-                  for name, props in fields.items() if "precision" in props]
-    if exceptions and str(frappe.conf.get("frappe_persian_allow_precision_9")) != "1":
-        raise RuntimeError("Review display and calculation precision before enabling "
-                           f"frappe_persian_allow_precision_9: {exceptions}")
-
-
 def preflight():
-    if selected_profile() == "complete":
-        _check_precision(plan("complete"))
+    profile = selected_profile()
+    if profile in ("complete", "declared"):
+        plan(profile)
+
+
+def apply_declared():
+    """Widen only the reviewed fields with an explicit precision, without changing profiles."""
+    return _apply(_targets("declared"))
 
 
 def _apply(targets):
     # Complete preflight before any setters or DDL. MariaDB can commit DDL separately.
     todo = _changes(targets)
-    _check_precision(todo)
     for dt, fields in todo.items():
         meta = frappe.get_meta(dt)
         for name, props in fields.items():
-            for prop, value in props.items():
-                if prop == "length" and int(meta.get_field(name).length or 0) >= value:
-                    continue
-                make_property_setter(dt, name, prop, str(value), "Int" if prop == "length" else "Select",
+            length = props["length"]
+            if int(meta.get_field(name).length or 0) < length:
+                make_property_setter(dt, name, "length", str(length), "Int",
                                      validate_fields_for_doctype=False)
         frappe.clear_cache(doctype=dt)
         frappe.db.updatedb(dt)

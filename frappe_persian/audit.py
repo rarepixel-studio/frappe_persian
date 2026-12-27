@@ -4,7 +4,7 @@ from pathlib import Path
 
 import frappe
 
-from frappe_persian.amounts import AMOUNT_FLOATS, role
+from frappe_persian.amounts import AMOUNT_FLOATS, PRECISION_EXCEPTIONS, role
 from frappe_persian.precision import OPERATIONS, STOCK_VALUES
 
 TARGET_TYPES = {"currency", "amount_float", "words"}
@@ -71,8 +71,10 @@ def _scan():
         if group == "words":
             sufficient = kind in ("varchar", "text", "mediumtext", "longtext") and size >= 480
         else:
-            sufficient = kind == "decimal" and width - scale >= 21 and scale == 9
-            if group in TARGET_TYPES and (kind != "decimal" or scale != 9):
+            declared = PRECISION_EXCEPTIONS.get(dt, {}).get(name)
+            valid = kind == "decimal" and scale in (9, declared)
+            sufficient = valid and width - scale >= 21 and (declared is None or width >= 30)
+            if group in TARGET_TYPES and not valid:
                 issues.append(f"Unexpected storage for {dt}.{name}")
         record = result.setdefault(app or "unknown", {}).setdefault(dt, {})
         record[name] = {

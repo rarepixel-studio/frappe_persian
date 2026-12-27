@@ -58,10 +58,18 @@ def rial_storage():
             # Compare as text. Python's float conversion would invalidate this test.
             placeholders = ", ".join(["%s"] * len(names))
             as_text = ", ".join(f"CAST({name} AS CHAR)" for name in names)
+            columns = precision._columns(dt)
             expected = []
             for sign in ("", "-"):
-                values = tuple("ر" * 480 if group == "words" else sign + "9" * 21 + ".123456789"
-                               for group in fields.values())
+                values = []
+                for name, group in fields.items():
+                    if group == "words":
+                        values.append("ر" * 480)
+                        continue
+                    _, width, scale, _ = columns[name]
+                    fraction = "." + "123456789"[:scale] if scale else ""
+                    values.append(sign + "9" * (width - scale) + fraction)
+                values = tuple(values)
                 cursor.execute(f"INSERT INTO {table} VALUES ({placeholders})", values)
                 expected.append(values)
             cursor.execute(f"SELECT {as_text} FROM {table}")

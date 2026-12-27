@@ -30,29 +30,32 @@ class TestRialCapacity(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, r"Unclassified Float New.x.*Missing column New.y.*New.old"):
             audit.targets()
 
+    @patch.object(precision, "frappe")
     @patch.object(precision, "get_definition")
-    def test_precision_exceptions_are_specific(self, definition):
+    def test_only_declared_fields_can_change_scale(self, definition, f):
         definition.side_effect = lambda kind, precision, length: f"decimal({length},{precision})"
+        f.db.sql.return_value = ()
         field = SimpleNamespace(fieldname="amount", fieldtype="Currency", length=0, precision="2")
-        with self.assertRaises(RuntimeError):
-            precision._numeric_target("Payment Reference", field, 9, False)
-        with self.assertRaises(RuntimeError):
-            precision._numeric_target("Unreviewed", field, 9, True)
-        self.assertEqual(precision._numeric_target("Payment Reference", field, 9, True),
-                         {"precision": 9, "length": 30})
-        field.precision = "3"
-        with self.assertRaises(RuntimeError):
-            precision._numeric_target("Payment Reference", field, 9, True)
+        for dt, complete in (("Payment Reference", False), ("Unreviewed", True)):
+            with self.assertRaises(RuntimeError):
+                precision._numeric_target(dt, field, 9, complete)
+        for dt, fields in precision.PRECISION_EXCEPTIONS.items():
+            for name, places in fields.items():
+                field.fieldname, field.precision = name, str(places)
+                self.assertEqual(precision._numeric_target(dt, field, 9, True), {"length": 30})
+                self.assertEqual(f.db.sql.call_args.args[1], (places,))
+        self.assertEqual(f.db.sql.call_count, 12)
 
     @patch.object(precision, "frappe")
     @patch.object(precision, "make_property_setter")
-    @patch.object(precision, "_changes")
-    def test_precision_review_precedes_any_setters(self, changes, setter, f):
-        f.conf = {}
-        changes.return_value = {"GL Entry": {"debit": {"length": 30}},
-                                "Payment Reference": {"amount": {"precision": 9, "length": 30}}}
-        with self.assertRaisesRegex(RuntimeError, "allow_precision_9"):
-            precision._apply({})
+    @patch.object(precision, "get_definition", return_value="decimal(30,2)")
+    @patch.object(precision, "_columns", return_value={"amount": ("decimal", 21, 9, None)})
+    def test_rounding_risk_stops_before_setters(self, columns, definition, setter, f):
+        f.get_meta.return_value.get_field.return_value = SimpleNamespace(
+            fieldname="amount", fieldtype="Currency", is_virtual=False, precision="2", length=0)
+        f.db.sql.return_value = ((1,),)
+        with self.assertRaisesRegex(RuntimeError, "Would round"):
+            precision._apply({"Payment Reference": {"amount": "numeric"}})
         setter.assert_not_called()
         f.db.updatedb.assert_not_called()
 
