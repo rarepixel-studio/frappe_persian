@@ -33,3 +33,40 @@ def translations():
             missing.append(doc['name'])
     assert not missing, missing
     return len(seen), accounts
+
+
+def rial_storage():
+    """Run on a rehearsal copy. Only write to temporary tables on a separate connection."""
+    from collections import Counter
+    from contextlib import closing
+    from uuid import uuid4
+
+    from frappe_persian import audit, precision
+
+    stats = audit.coverage()
+    if stats["review"] or stats["pending"] or precision.plan("complete"):
+        raise RuntimeError(f"Unresolved rial capacity: {stats}")
+
+    counts = Counter()
+    with closing(f.db.get_connection()) as conn, closing(conn.cursor()) as cursor:
+        for dt, fields in audit.targets().items():
+            table = "rial_check_" + uuid4().hex
+            names = ["`" + name.replace("`", "``") + "`" for name in fields]
+            source = dt.replace("`", "``")
+            cursor.execute(f"CREATE TEMPORARY TABLE {table} AS "
+                           f"SELECT {', '.join(names)} FROM `tab{source}` WHERE 0")
+            # Compare as text. Python's float conversion would invalidate this test.
+            placeholders = ", ".join(["%s"] * len(names))
+            as_text = ", ".join(f"CAST({name} AS CHAR)" for name in names)
+            expected = []
+            for sign in ("", "-"):
+                values = tuple("ر" * 480 if group == "words" else sign + "9" * 21 + ".123456789"
+                               for group in fields.values())
+                cursor.execute(f"INSERT INTO {table} VALUES ({placeholders})", values)
+                expected.append(values)
+            cursor.execute(f"SELECT {as_text} FROM {table}")
+            if sorted(cursor.fetchall()) != sorted(expected):
+                raise RuntimeError(f"Rial storage round trip failed for {dt}")
+            counts.update(fields.values())
+            cursor.execute(f"DROP TEMPORARY TABLE {table}")
+    return dict(counts)

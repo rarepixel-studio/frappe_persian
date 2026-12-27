@@ -11,9 +11,9 @@ def preflight():
     native = iran._original or fs.get_period_list
     if "split_on_fiscal_year" not in signature(native).parameters:
         raise RuntimeError("Review Jalali period compatibility with this ERPNext version.")
-    precision.selected_doctypes()
+    precision.preflight()
 
 
 def sync():
     preflight()
-    precision.ensure_currency_fields(precision.selected_doctypes())
+    precision.sync()
