@@ -21,6 +21,7 @@ Persian translations, right-to-left layout fixes, Jalali financial reports and s
 | RTL layout | Fixes for unwanted horizontal scrolling around charts and clipped Persian sidebar labels. |
 | Jalali dates | The date picker respects the English digit setting. Financial reports support ERPNext v16’s fiscal year split option when using Jalali periods. Dates remain Gregorian in storage. |
 | Ledger preview | A Persian debit and credit summary on desktop and mobile, with a detailed grid for sorting and filtering. |
+| Banking | Persian labels for the standalone Banking page, its five tabs, balances and transaction matching. Date filters remain Gregorian. |
 | Rial display | Whole amounts such as `1,234,000` and fractional rates such as `1,234.00025` in Desk and standard print formatting. |
 
 ## Installation
@@ -126,9 +127,11 @@ Expect an empty second plan and empty `pending` and `review` results. The storag
 Run the unit tests from the Bench directory. The translation check needs an installed site.
 
 ```sh
-env/bin/python -m unittest frappe_persian.test_rial frappe_persian.test_precision
+env/bin/python -m unittest frappe_persian.test_rial frappe_persian.test_precision frappe_persian.test_banking
 bench --site "$SITE" execute frappe_persian.verify.translations
 ```
+
+The [Banking hook](frappe_persian/banking.py) uses the session translation dictionary and adds page-specific Persian labels before React starts. It targets the loader in ERPNext 16.64.0 on `/banking` and its subpages. If the loader changes, the hook leaves the page untouched. After upgrades, check the title, five tabs and search box in Persian and English.
 
 When editing [Persian translations](frappe_persian/translations/fa.csv), preserve numbered placeholders, English digits and the `Persian Account` context. The optional [category dictionary](frappe_persian/account_categories.csv) and [extended account labels](frappe_persian/public/account_labels.js) are included for custom integrations and are disabled by default.
 

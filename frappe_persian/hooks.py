@@ -18,6 +18,7 @@ app_include_js = [
 doctype_tree_js = {"Account": "public/account_tree.js"}
 
 before_request = ["frappe_persian.periods.apply", "frappe_persian.rial.apply"]
+after_request = ["frappe_persian.banking.localize"]
 before_job = ["frappe_persian.periods.apply", "frappe_persian.rial.apply"]
 before_install = "frappe_persian.install.preflight"
 before_migrate = "frappe_persian.install.preflight"
